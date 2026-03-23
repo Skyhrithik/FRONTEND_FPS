@@ -4814,3 +4814,7 @@ class _CategoryInfo {
   final IconData icon;
   _CategoryInfo({required this.id, required this.name, required this.icon});
 }
+  final String name;
+  final IconData icon;
+  _CategoryInfo({required this.id, required this.name, required this.icon});
+}

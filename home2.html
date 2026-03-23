@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fair Price Shop Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#14b8a5",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#11211f",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen pb-20">
+<!-- Header Section -->
+<div class="bg-gradient-to-b from-primary/10 to-background-light dark:from-primary/20 dark:to-background-dark rounded-b-3xl pb-6 pt-4 px-4 shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<button class="flex items-center justify-center size-10 rounded-full bg-white/50 dark:bg-black/20 text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">Fair Price Shop</h1>
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="relative flex items-center w-full h-12 rounded-xl bg-white dark:bg-slate-800 shadow-sm overflow-hidden px-4">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 mr-2">search</span>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm placeholder-slate-400 dark:placeholder-slate-500" placeholder="Search groceries, dairy, electronics..." type="text"/>
+<button class="flex items-center justify-center ml-2 text-primary">
+<span class="material-symbols-outlined">mic</span>
+</button>
+</div>
+</div>
+<!-- Categories -->
+<div class="mt-6 px-4">
+<h2 class="text-lg font-bold mb-4">Categories</h2>
+<div class="flex gap-4 overflow-x-auto pb-2 hide-scrollbar snap-x">
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="size-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">shopping_basket</span>
+</div>
+<span class="text-xs font-medium">Grocery</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="size-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">local_drink</span>
+</div>
+<span class="text-xs font-medium">Dairy</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="size-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">devices</span>
+</div>
+<span class="text-xs font-medium">Electronics</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="size-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">kitchen</span>
+</div>
+<span class="text-xs font-medium">Kitchen</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="size-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<span class="text-xs font-medium">Care</span>
+</div>
+</div>
+</div>
+<!-- Featured Products -->
+<div class="mt-8 px-4">
+<div class="flex justify-between items-end mb-4">
+<h2 class="text-lg font-bold">Featured Products</h2>
+<button class="text-sm font-medium text-primary">See All</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Product Card 1 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
+<div class="aspect-square bg-slate-100 dark:bg-slate-700 rounded-xl mb-3 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-primary/20 mix-blend-multiply" data-alt="Rice bag product image"></div>
+<span class="absolute top-2 left-2 bg-red-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">SALE</span>
+</div>
+<h3 class="font-bold text-sm mb-1 line-clamp-2">Premium Basmati Rice 5kg</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 mb-2">Pantry</span>
+<div class="mt-auto flex items-center justify-between">
+<div class="bg-primary/10 dark:bg-primary/20 px-2 py-1 rounded-lg">
+<span class="font-bold text-primary text-sm">$12.99</span>
+</div>
+<button class="size-8 rounded-full bg-primary text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
+<div class="aspect-square bg-slate-100 dark:bg-slate-700 rounded-xl mb-3 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-primary/20 mix-blend-multiply" data-alt="Cooking oil bottle image"></div>
+</div>
+<h3 class="font-bold text-sm mb-1 line-clamp-2">Organic Sunflower Oil 1L</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 mb-2">Grocery</span>
+<div class="mt-auto flex items-center justify-between">
+<div class="bg-primary/10 dark:bg-primary/20 px-2 py-1 rounded-lg">
+<span class="font-bold text-primary text-sm">$4.50</span>
+</div>
+<!-- Quantity Selector (Active state) -->
+<div class="flex items-center gap-1 bg-slate-100 dark:bg-slate-700 rounded-full p-0.5">
+<button class="size-6 rounded-full bg-white dark:bg-slate-600 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="text-xs font-bold w-4 text-center">1</span>
+<button class="size-6 rounded-full bg-primary text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
+<div class="aspect-square bg-slate-100 dark:bg-slate-700 rounded-xl mb-3 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-primary/20 mix-blend-multiply" data-alt="Fresh milk carton image"></div>
+</div>
+<h3 class="font-bold text-sm mb-1 line-clamp-2">Whole Cow Milk 1L</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 mb-2">Dairy</span>
+<div class="mt-auto flex items-center justify-between">
+<div class="bg-primary/10 dark:bg-primary/20 px-2 py-1 rounded-lg">
+<span class="font-bold text-primary text-sm">$2.20</span>
+</div>
+<button class="size-8 rounded-full bg-primary text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
+<div class="aspect-square bg-slate-100 dark:bg-slate-700 rounded-xl mb-3 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-primary/20 mix-blend-multiply" data-alt="Fresh eggs carton image"></div>
+</div>
+<h3 class="font-bold text-sm mb-1 line-clamp-2">Farm Fresh Eggs 12 Pack</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 mb-2">Dairy</span>
+<div class="mt-auto flex items-center justify-between">
+<div class="bg-primary/10 dark:bg-primary/20 px-2 py-1 rounded-lg">
+<span class="font-bold text-primary text-sm">$3.80</span>
+</div>
+<button class="size-8 rounded-full bg-primary text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-800 border-t border-slate-100 dark:border-slate-700 pb-safe pt-2 px-4 shadow-[0_-4px_20px_-10px_rgba(0,0,0,0.1)] z-50">
+<div class="flex justify-between items-center pb-2">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">category</span>
+<span class="text-[10px] font-medium">Categories</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 relative" href="#">
+<div class="relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 flex h-3 w-3 items-center justify-center rounded-full bg-red-500 text-[8px] font-bold text-white">1</span>
+</div>
+<span class="text-[10px] font-medium">Cart</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</div>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 16px);
+        }
+    </style>
+</body></html>

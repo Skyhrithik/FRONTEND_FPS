@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Premium Fair Price Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#14B8A6", // Teal color from prompt
+                        "background-light": "#FAFFFE",
+                        "background-dark": "#121212",
+                        "header-light-start": "#E7FBF8",
+                        "header-light-end": "#FAFFFE",
+                        "header-dark-start": "#1A2E2C",
+                        "header-dark-end": "#121212",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1E1E1E",
+                        "text-main-light": "#1F2937",
+                        "text-main-dark": "#F9FAFB",
+                        "text-muted-light": "#6B7280",
+                        "text-muted-dark": "#9CA3AF"
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Inter'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        'lg': '1rem',
+                        'xl': '1.5rem',
+                        '2xl': '2rem'
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-body antialiased min-h-screen">
+<header class="bg-gradient-to-b from-header-light-start to-header-light-end dark:from-header-dark-start dark:to-header-dark-end rounded-b-[2.5rem] pt-12 pb-6 px-5 shadow-sm">
+<div class="flex items-center gap-4 mb-6">
+<button class="text-text-main-light dark:text-text-main-dark hover:opacity-80 transition-opacity">
+<span class="material-icons-outlined text-3xl">menu</span>
+</button>
+<div class="flex-1 relative">
+<span class="material-icons-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-text-muted-light dark:text-text-muted-dark">search</span>
+<input class="w-full bg-white dark:bg-card-dark text-text-main-light dark:text-text-main-dark rounded-full py-3.5 pl-12 pr-12 focus:outline-none focus:ring-2 focus:ring-primary shadow-soft border-none text-[15px]" placeholder="Search essentials..." type="text"/>
+<span class="material-icons-outlined absolute right-4 top-1/2 transform -translate-y-1/2 text-primary">mic</span>
+</div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-5 pb-2 -mx-5 px-5">
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-orange-50 dark:bg-orange-900/30 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-orange-500 text-3xl">bakery_dining</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Grocery</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-blue-500 text-3xl">water_drop</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Dairy</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-purple-50 dark:bg-purple-900/30 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-purple-500 text-3xl">devices</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Electronics</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-pink-50 dark:bg-pink-900/30 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-pink-500 text-3xl">kitchen</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Kitchen</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-green-50 dark:bg-green-900/30 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-green-500 text-3xl">eco</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Fruits &amp; Veg</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center shadow-sm">
+<span class="material-icons-outlined text-gray-500 text-3xl">icecream</span>
+</div>
+<span class="text-xs font-medium text-text-main-light dark:text-text-main-dark">Snacks</span>
+</div>
+</div>
+</header>
+<main class="px-5 py-6">
+<div class="bg-gradient-to-r from-teal-50 to-emerald-50 dark:from-teal-900/20 dark:to-emerald-900/20 rounded-2xl p-6 mb-8 border border-teal-100 dark:border-teal-800/30 flex items-center justify-between shadow-sm relative overflow-hidden">
+<div class="relative z-10 max-w-[65%]">
+<h2 class="font-display font-bold text-xl text-teal-900 dark:text-teal-100 leading-tight mb-2">Quality Essentials at Fair Prices</h2>
+<p class="text-sm text-teal-700 dark:text-teal-300">Curated for your daily needs.</p>
+</div>
+<div class="absolute right-0 top-0 bottom-0 w-1/3 opacity-20 dark:opacity-10 pointer-events-none flex items-center justify-end pr-4">
+<span class="material-icons-outlined text-8xl text-teal-600 dark:text-teal-400">local_florist</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Cooking Oil Bottle" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj7ryHR-tDp6MRPwnzB6V9iGmG_9LSHLElQGlVIUtdBHi8IE8fOin3FafMP9JVyOzAfN5-RmA2oA5NIe5bHJA48Xpp1viyCc831oLS0YqcHN_Nr9jb11FhPNkgIi646ck5TyHaLVDiDVRHRGQZjdTkxxwekGHDqC0eC3LNOELV8PuXPItL16cqtwC42W6hoaCeEIV59VScjj1_1s2y1FzhQ4OBVbRxcCBvp1TtENloWaONZPJy0lPXHj6VrPOwYs2-lTfpCXJKQno"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Fortune Kachi Ghani Oil</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹142
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Wheat Flour Bag" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzXOHkDoNuIDO05km2imUplN4g6xfJ5P5pJ-1cEjWC16gistt8sThPTHNaLDQxAPlp7GWNcM5eYpGaAhjtYHlgXNQWpVl4C-8LFrhqsqpyM3iCnZSQIokGEgewB0rJqnj_4bPy1buwUI5afJuFyrEPB5nsgDxYyzFD7kTP6qeSXaqV-frsbVNCH_ZJ2wMMQ_15xyBaElffAOh1lu8Ra4ptPZn4m7pj-ddq9uIbiqpuHUY3PLGvDYu3LBiWmDMtehxE8qSm7nkh11c"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Aashirvaad MP Atta</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹228
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Salt Packet" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFzKC8ig6GNWaOv8G7ljqDlw3s_5LAYJseLO-IrRQ3fCsbNAiDatn22s33dvvKsHWqehX2W3I9rI6URE7QaONu5m_6wb5M1FrX8Zqywhox3TIoiYw4IkqAauRRTsD-eOsZgwGH0SAzoUJsjm9aCZf9lNzRzO7B1PqHQfeCeuJdlAKBqLuStK-f4PdteNqwhkwEfRS0K-PEL3QsDJc_Jrm7vn3TPJz9pmPaEliL_EQjClD9SvlExDx6l8pFrtYDcfFREGP882H4Xto"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Tata Salt Lite</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹28
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Pulses Packet" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdXkNCuqCh1alFMp9Uj37h1jUhQgpgQDcWmHA39P0rM7vQPdAk_Q1o4oWYmmDJrxO7wlfkSO7r2jGrtAz2fKMH6DASiMs9_3gDLVHKixU69WsyVDgdSgGEHgb8WJd5v8boT74cb379iDV1-UgU4s0zZ7r0wYaZWn-ZTMqRK5UnJBChOO1lhircjMRSj2RJpLAKiPViJ66zg7x7ndaySjfkVhbR3htDMlXiLpoNmqgZEbCcq2x7DNCT41q0VI0YHEp0bObKkVDH5Y4"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Unpolished Arhar Dal</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹180
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Vacuum Pack Atta" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHKzZxxbY8irC3mS03lOY3D4g77FV9yUR2TFVJycN14H6-kTcFZe31RMF8BzrNBxlzI7qOf8vyJosUsg14t0dsaDmdCFAS_LYT0m4mP6-aWF3sJCvTe2oAn6v62_milGVkKseA0X2ZEtu6hFs2FKYMnI9OIgZ9fR91BVieyqhNakSPTZ2dfhPwK0thGnoU910LpAbufeYoDC3P6ef-r99y8PnSlC6dL42J6ZFHN6e5-8-TkG9QJ15l8L2pyTETsrbpuh_CkNC6s9s"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Aashirvaad Vacuum Atta</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹245
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-soft flex flex-col items-center border border-gray-100 dark:border-gray-800">
+<div class="w-full aspect-square bg-gray-50 dark:bg-gray-800/50 rounded-lg mb-3 flex items-center justify-center overflow-hidden p-4">
+<img alt="Tur Dal" class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9QeE7oSKsmcDhS779G3u8GjdxKjY83l0XLBKop6Zs0D0UzW0MLDpYApJKrmMvvVDvFIRH6twQCOXzNYptz3ivOYRi5Rl0WEuUul6xCmaObR3drDCoDPoLAv0NyOztsqWvtkqqwsDJfZelxmApH3sKa7rGNIymBKsf2jBStAd-eLkRhFPW1tlpHSxKfJGrX0f8dLJSyr9O6TLJtImmYP40bKZXV3peJ5EaRC5NjZfD0gMNK0qZPuIkXx7emWw2nMScKi4SphcOmp0"/>
+</div>
+<h3 class="font-display font-bold text-[15px] text-center text-text-main-light dark:text-text-main-dark leading-tight h-10 overflow-hidden mb-2">Premium Tur Dal</h3>
+<div class="bg-primary text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                    ₹165
+                </div>
+<div class="flex items-center justify-between w-full px-2 mt-auto">
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">remove</span>
+</button>
+<span class="font-semibold text-text-main-light dark:text-text-main-dark">1</span>
+<button class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-teal-600 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+
+</body></html>
